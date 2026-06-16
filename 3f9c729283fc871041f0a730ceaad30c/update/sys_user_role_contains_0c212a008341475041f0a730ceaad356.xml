@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
+    <sys_user_role_contains action="INSERT_OR_UPDATE">
+        <contains display_value="x_1971797_loaner_0.user" name="x_1971797_loaner_0.user">88ac729283fc871041f0a730ceaad352</contains>
+        <role display_value="x_1971797_loaner_0.admin" name="x_1971797_loaner_0.admin">c0ac729283fc871041f0a730ceaad346</role>
+        <sys_class_name>sys_user_role_contains</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-19 17:59:03</sys_created_on>
+        <sys_id>0c212a008341475041f0a730ceaad356</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1971797_loaner_0.user.x_1971797_loaner_0.admin</sys_name>
+        <sys_package display_value="Loaner Request" source="x_1971797_loaner_0">3f9c729283fc871041f0a730ceaad30c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">3f9c729283fc871041f0a730ceaad30c</sys_scope>
+        <sys_update_name>sys_user_role_contains_0c212a008341475041f0a730ceaad356</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 17:59:03</sys_updated_on>
+    </sys_user_role_contains>
+</record_update>

@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="6cf7947e83f84b1041f0a730ceaad303" sys_domain="global" table="x_1971797_loaner_0_loaner_request" version="3" view="ess">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-15 10:54:59</sys_created_on>
+            <sys_id>8db95072833c4b1041f0a730ceaad3f6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1971797_loaner_0_loaner_request" sys_domain="global" view="a73ba242183232108bb255f46a373a81">6cf7947e83f84b1041f0a730ceaad303</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-15 10:54:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>requested_for</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-15 10:54:59</sys_created_on>
+            <sys_id>0db95072833c4b1041f0a730ceaad3f7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1971797_loaner_0_loaner_request" sys_domain="global" view="a73ba242183232108bb255f46a373a81">6cf7947e83f84b1041f0a730ceaad303</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-15 10:54:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assigned_to</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-15 10:54:59</sys_created_on>
+            <sys_id>89b95072833c4b1041f0a730ceaad3f8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1971797_loaner_0_loaner_request" sys_domain="global" view="a73ba242183232108bb255f46a373a81">6cf7947e83f84b1041f0a730ceaad303</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-15 10:54:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>cmdb_ci</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-15 10:54:59</sys_created_on>
+            <sys_id>09b95072833c4b1041f0a730ceaad3f9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1971797_loaner_0_loaner_request" sys_domain="global" view="a73ba242183232108bb255f46a373a81">6cf7947e83f84b1041f0a730ceaad303</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-15 10:54:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-15 10:54:59</sys_created_on>
+            <sys_id>85b95072833c4b1041f0a730ceaad3fa</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1971797_loaner_0_loaner_request" sys_domain="global" view="a73ba242183232108bb255f46a373a81">6cf7947e83f84b1041f0a730ceaad303</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-15 10:54:59</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>stat0</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-15 10:54:59</sys_created_on>
+            <sys_id>05b95072833c4b1041f0a730ceaad3fb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1971797_loaner_0_loaner_request" sys_domain="global" view="a73ba242183232108bb255f46a373a81">6cf7947e83f84b1041f0a730ceaad303</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-15 10:54:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>start_date</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-15 10:54:59</sys_created_on>
+            <sys_id>81b95072833c4b1041f0a730ceaad3fc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1971797_loaner_0_loaner_request" sys_domain="global" view="a73ba242183232108bb255f46a373a81">6cf7947e83f84b1041f0a730ceaad303</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-15 10:54:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>end_date</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-15 10:54:59</sys_created_on>
+            <sys_id>01b95072833c4b1041f0a730ceaad3fd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1971797_loaner_0_loaner_request" sys_domain="global" view="a73ba242183232108bb255f46a373a81">6cf7947e83f84b1041f0a730ceaad303</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-15 10:54:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>item_type</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-15 10:54:59</sys_created_on>
+            <sys_id>8db95072833c4b1041f0a730ceaad3fd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1971797_loaner_0_loaner_request" sys_domain="global" view="a73ba242183232108bb255f46a373a81">6cf7947e83f84b1041f0a730ceaad303</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-15 10:54:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>location_to_be_used</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-15 10:54:59</sys_created_on>
+            <sys_id>0db95072833c4b1041f0a730ceaad3fe</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1971797_loaner_0_loaner_request" sys_domain="global" view="a73ba242183232108bb255f46a373a81">6cf7947e83f84b1041f0a730ceaad303</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-15 10:54:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>depot</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-15 10:54:59</sys_created_on>
+            <sys_id>89b95072833c4b1041f0a730ceaad3ff</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1971797_loaner_0_loaner_request" sys_domain="global" view="a73ba242183232108bb255f46a373a81">6cf7947e83f84b1041f0a730ceaad303</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-15 10:54:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_1971797_loaner_0_loaner_request</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-15 10:47:18</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>6cf7947e83f84b1041f0a730ceaad303</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1971797_loaner_0_loaner_request</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Loaner Request" source="x_1971797_loaner_0">3f9c729283fc871041f0a730ceaad30c</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Loaner Request">3f9c729283fc871041f0a730ceaad30c</sys_scope>
+            <sys_update_name>sys_ui_section_6cf7947e83f84b1041f0a730ceaad303</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-15 10:47:18</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Self Service" name="ess">a73ba242183232108bb255f46a373a81</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>
